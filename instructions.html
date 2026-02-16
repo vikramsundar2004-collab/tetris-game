@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tetris Instructions</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="instructions-layout">
+    <section class="panel instructions">
+      <div class="panel-head">
+        <h1>How To Play Tetris</h1>
+        <button id="theme-toggle" class="btn secondary" type="button" aria-label="Toggle dark and bright mode">Bright Mode</button>
+      </div>
+
+      <p class="meta">Stack falling blocks to fill complete horizontal lines without leaving gaps.</p>
+
+      <h2>Controls</h2>
+      <ul>
+        <li><strong>Left Arrow:</strong> Move piece left</li>
+        <li><strong>Right Arrow:</strong> Move piece right</li>
+        <li><strong>Up Arrow:</strong> Rotate piece</li>
+        <li><strong>Down Arrow:</strong> Soft drop (faster fall)</li>
+        <li><strong>Space:</strong> Hard drop (instant fall)</li>
+        <li><strong>P:</strong> Pause or resume</li>
+      </ul>
+
+      <h2>Scoring</h2>
+      <ul>
+        <li>Soft drop: +1 per cell</li>
+        <li>Hard drop: +2 per cell</li>
+        <li>1 line clear: +100 x level</li>
+        <li>2 line clear: +300 x level</li>
+        <li>3 line clear: +500 x level</li>
+        <li>4 line clear (Tetris): +800 x level</li>
+      </ul>
+
+      <h2>Leveling</h2>
+      <p>Every 10 lines increases your level and speeds up piece drop rate.</p>
+
+      <div class="actions">
+        <a class="btn primary" href="index.html">Start Game</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="theme.js"></script>
+</body>
+</html>

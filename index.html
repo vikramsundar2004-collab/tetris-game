@@ -1,0 +1,39 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tetris</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="layout">
+    <section class="panel">
+      <div class="panel-head">
+        <h1>Tetris</h1>
+        <button id="theme-toggle" class="btn secondary" type="button" aria-label="Toggle dark and bright mode">Bright Mode</button>
+      </div>
+      <p class="meta">Arrows to move, Up to rotate, Down to soft drop, Space to hard drop, P to pause.</p>
+      <div class="stats">
+        <div><span>Score</span><strong id="score">0</strong></div>
+        <div><span>Lines</span><strong id="lines">0</strong></div>
+        <div><span>Level</span><strong id="level">1</strong></div>
+      </div>
+      <div class="actions">
+        <button id="restart" class="btn primary" type="button">Restart</button>
+        <a class="btn link" href="instructions.html">How To Play</a>
+      </div>
+    </section>
+
+    <section class="board-wrap">
+      <canvas id="board" width="300" height="600" aria-label="Tetris board"></canvas>
+      <div id="overlay" class="overlay hidden">
+        <h2 id="overlay-text">Paused</h2>
+      </div>
+    </section>
+  </main>
+
+  <script src="theme.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
